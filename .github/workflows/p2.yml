@@ -1,0 +1,15 @@
+name: p2
+on: [push, workflow_dispatch]
+jobs:
+  m13:
+    runs-on: macos-13
+    steps: [{run: "sw_vers && echo M13_OK"}]
+  m14:
+    runs-on: macos-14
+    steps: [{run: "sw_vers && echo M14_OK"}]
+  m15:
+    runs-on: macos-15
+    steps: [{run: "sw_vers && echo M15_OK"}]
+  m15i:
+    runs-on: macos-15-intel
+    steps: [{run: "sw_vers && echo M15I_OK"}]
